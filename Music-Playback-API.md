@@ -4,7 +4,7 @@ The music playback API is used to add functionality for music playback at differ
 # Documentation
 
 ## Constructors
-### `P = new Playback()`:
+### `P = Playback()`:
 Creates an empty object of type playback.
 
 NOTE: this constructor mus be [initialized](https://github.com/coenvalk/conductAR/wiki/_new#playbackinitfile) before playback can start.
@@ -13,7 +13,7 @@ N/A
 #### Returns
 **`P`**: New object of type Playback.
 
-### `P = new Playback(File, port='TiMidity port 1')`:
+### `P = Playback(File, port='TiMidity port 1')`:
 Creates a Playback object and initializes it with file given.
 #### Params
 **`File`**: String path to .mid file to be read and played back.

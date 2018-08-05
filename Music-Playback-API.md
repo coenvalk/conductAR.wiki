@@ -37,7 +37,7 @@ Initializes playback. Must occur before starting to play.
 N/A.
 
 #### Throws
-**`IOError`** if file doesn't exist or is in the wrong format.
+**`IOError`**: if file doesn't exist or is in the wrong format.
 
 ### `Playback.change_file(File)`:
 Changes the input file for playback. starts playback at the beginning of the file.
@@ -46,12 +46,14 @@ Changes the input file for playback. starts playback at the beginning of the fil
 ### Returns
 N/A
 ### Throws
-**`IOError`** if file doesn't exist or is in the wrong format.
+**`IOError`**: if file doesn't exist or is in the wrong format.
 
-### `Playback.change_port(port)`
+### `Playback.change_port(port)`:
 Changes port for music playback. Continues where previous playback left off.
 #### Params
 **`port`**: String name of port to be used for music playback.
+#### Returns
+N/A
 
 ## Playback
 

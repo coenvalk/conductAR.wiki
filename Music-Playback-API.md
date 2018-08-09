@@ -13,12 +13,12 @@ N/A
 #### Returns
 **`P`**: New object of type Playback.
 
-### `P = Playback(File, port='TiMidity port 1')`:
+### `P = Playback(File, port=None)`:
 Creates a Playback object and initializes it with file given.
 #### Params
 **`File`**: String path to .mid file to be read and played back.
 
-**`port`**: String name of port to be used for music playback.
+**`port`**: String name of port to be used for music playback. Defaults to the first available midi through port
 
 #### Returns
 **`P`**: New object of type Playback.
@@ -27,7 +27,7 @@ Creates a Playback object and initializes it with file given.
 **`IOError`** if file doesn't exist or is in the wrong format.
 
 ## Initialization
-### `Playback.init(File, port='TiMidity port 1')`:
+### `Playback.init(File, port=None)`:
 Initializes playback. Must occur before starting to play.
 #### Params
 **`File`**: String path to .mid file to be read and played back.
